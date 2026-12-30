@@ -1,0 +1,11 @@
+# Python environments and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets (API keys) - NEVER upload
+.env
+
+# Editor / system files
+.vscode/
+Thumbs.db
